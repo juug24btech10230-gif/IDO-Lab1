@@ -1,0 +1,2 @@
+I want to learn CI/CD pipelines.
+I want to master infrastructure as code.
